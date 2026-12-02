@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layoutDirection="rtl" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="إضافة مهمة" android:textSize="26sp" android:textStyle="bold" android:textColor="#174D48"/>
+        <EditText android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:hint="عنوان المهمة"/>
+        <EditText android:id="@+id/location" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:hint="الموقع"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="حالة المهمة" android:textSize="16sp"/>
+        <Spinner android:id="@+id/status" android:layout_width="match_parent" android:layout_height="48dp"/>
+        <Button android:id="@+id/pick" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="اختيار صورة"/>
+        <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="160dp" android:contentDescription="معاينة الصورة"/>
+        <Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="حفظ المهمة"/>
+    </LinearLayout>
+</ScrollView>
