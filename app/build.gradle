@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' version '8.10.0' }
+android {
+    namespace 'edu.tasky'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'edu.tasky'
+        minSdk 26
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
+}
+dependencies {
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+}
+
+if (System.getProperty('os.name').startsWith('Windows')) {
+    tasks.withType(JavaCompile).configureEach {
+        options.fork = true
+        options.forkOptions.executable = new File(System.getProperty('java.home'), 'bin/javac.exe').absolutePath
+    }
+}
